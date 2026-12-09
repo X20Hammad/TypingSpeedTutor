@@ -328,3 +328,44 @@ NextRow:
     popad
     ret
 ShowLeaderboard ENDP
+
+.data
+askPrompt   BYTE "Enter your name (max 7 letters): ",0
+defaultName BYTE "PLAYER",0,0
+
+.code
+; AskName
+; receives: nothing
+; returns: playerName filled with the typed name (PLAYER if left empty)
+AskName PROC
+    pushad
+    call Clrscr
+    mov dh, 8
+    mov dl, 15
+    call Gotoxy
+    mov eax, yellow + (black * 16)
+    call SetTextColor
+    mov edx, OFFSET askPrompt
+    call WriteString
+    mov eax, white + (black * 16)
+    call SetTextColor
+
+    mov edi, OFFSET playerName       ; clear the 8 byte name first
+    mov ecx, 8
+    mov al, 0
+    cld
+    rep stosb
+
+    mov edx, OFFSET playerName
+    mov ecx, 7                       ; 7 letters + the 0 at the end
+    call ReadString                  ; EAX = number of characters typed
+    cmp eax, 0
+    jne NameDone
+    mov esi, OFFSET defaultName      ; nothing typed, use PLAYER
+    mov edi, OFFSET playerName
+    mov ecx, 8
+    rep movsb
+NameDone:
+    popad
+    ret
+AskName ENDP

@@ -15,6 +15,7 @@ main PROC
     call Randomize
     call LoadWordBank
     call LoadScores
+    call AskName
 
 MenuLoop:
     call DrawMenu
