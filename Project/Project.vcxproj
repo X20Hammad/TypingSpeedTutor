@@ -152,13 +152,10 @@
     <None Include="VirtualKeys.inc" />
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="main.asm">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
-    </MASM>
+    <Library Include="Irvine32.lib" />
   </ItemGroup>
   <ItemGroup>
-    <Library Include="Irvine32.lib" />
+    <MASM Include="main.asm" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

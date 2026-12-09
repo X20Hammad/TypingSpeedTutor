@@ -15,12 +15,6 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include="data.inc">
-      <Filter>Source Files</Filter>
-    </None>
-    <None Include="fileio.inc">
-      <Filter>Source Files</Filter>
-    </None>
     <None Include="Irvine32.inc">
       <Filter>Source Files</Filter>
     </None>
@@ -28,6 +22,12 @@
       <Filter>Source Files</Filter>
     </None>
     <None Include="VirtualKeys.inc">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="data.inc">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="fileio.inc">
       <Filter>Source Files</Filter>
     </None>
     <None Include="logic.inc">
@@ -38,13 +38,13 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="main.asm">
-      <Filter>Source Files</Filter>
-    </MASM>
-  </ItemGroup>
-  <ItemGroup>
     <Library Include="Irvine32.lib">
       <Filter>Source Files</Filter>
     </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="main.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
   </ItemGroup>
 </Project>

@@ -1,0 +1,24 @@
+1|cat dog sun map pen cup
+1|red blue green pink gold
+1|sit run jump walk talk
+1|book desk lamp door wall
+1|rain wind snow fog cloud
+1|milk rice egg tea bread
+1|car bus van bike train
+1|hand foot head knee neck
+2|the quick brown fox jumps over the lazy dog
+2|practice makes a person faster and more accurate
+2|assembly language gives full control of the machine
+2|a good programmer always tests the code carefully
+2|the library is quiet and the students are reading
+2|keep your eyes on the screen and your fingers on the keys
+2|every small step brings you closer to the goal
+2|learning to type fast takes patience and daily practice
+3|Pay $25 by 5pm on 12/12/2026!
+3|Room #204 opens at 8:30 and closes at 4:45.
+3|Email: team8@air.edu.pk (reply within 24 hrs)
+3|Score = 95% + 5 bonus; total = 100!
+3|Call 051-555-0199 or visit shop No. 7 & 9.
+3|Buy 3 pens @ $1.50, 2 books @ $12 = $28.50
+3|The answer is (7 * 8) - 6 = 50, not 52?
+3|Use the code A1-B2-C3 before 11:59 pm.
