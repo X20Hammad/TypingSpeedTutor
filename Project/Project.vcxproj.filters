@@ -21,9 +21,6 @@
     <None Include="fileio.inc">
       <Filter>Source Files</Filter>
     </None>
-    <None Include="ui.inc">
-      <Filter>Source Files</Filter>
-    </None>
     <None Include="Irvine32.inc">
       <Filter>Source Files</Filter>
     </None>
@@ -34,6 +31,9 @@
       <Filter>Source Files</Filter>
     </None>
     <None Include="logic.inc">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="ui.inc">
       <Filter>Source Files</Filter>
     </None>
   </ItemGroup>
